@@ -105,6 +105,7 @@ markers:
       ', id: KR4e0135_krp_044-bkkkrnewl20}
   - {type: line-break, offset: 291, content: '', id: KR4e0135_WYG_044-2a03}
   - {type: punctuation, offset: 302, content: (, id: KR4e0135_krp_044-bkkpn1}
+  - {type: voice, offset: 302, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 303, content: /, id: KR4e0135_krp_044-bkkpn2}
   - {type: punctuation, offset: 303, content: ), id: KR4e0135_krp_044-bkkpn3}
   - {type: 'kr:newline', offset: 312, content: '
@@ -716,6 +717,7 @@ markers:
   - {type: variant, offset: 2721, length: 3, content: 孑焉正, WYG: 􅐐}
   - {type: 'kr:non-cjk', offset: 2722, content: '*', id: KR4e0135_krp_044-bkkkrnonc2}
   - {type: punctuation, offset: 2722, content: (, id: KR4e0135_krp_044-bkkpn4}
+  - {type: voice, offset: 2722, length: 2, name: note, id: n2}
   - {type: 'kr:non-cjk', offset: 2723, content: '-', id: KR4e0135_krp_044-bkkkrnonc3}
   - {type: 'kr:non-cjk', offset: 2724, content: '+?', id: KR4e0135_krp_044-bkkkrnonc4}
   - {type: punctuation, offset: 2724, content: ), id: KR4e0135_krp_044-bkkpn5}
@@ -1208,6 +1210,7 @@ markers:
   - {type: line-break, offset: 4673, content: '', id: KR4e0135_WYG_044-15b06}
   - {type: substitution, offset: 4673, original: 澣, replacement: 浣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18265}}
   - {type: punctuation, offset: 4675, content: (, id: KR4e0135_krp_044-bkkpn6}
+  - {type: voice, offset: 4675, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 4676, content: /, id: KR4e0135_krp_044-bkkpn7}
   - {type: punctuation, offset: 4676, content: ), id: KR4e0135_krp_044-bkkpn8}
   - {type: indent, offset: 4676, content: 　, id: KR4e0135_krp_044-bkkind17}
@@ -1699,4 +1702,4 @@ markers:
 
       ', id: KR4e0135_krp_044-bkkkrnewl377}
   back: []
-hash: sha256:19086b4a317dced13fa9d2c34a5d88ddf24e56c2204bdc7fc344f8a66972a9b4
+hash: sha256:189de86d514dd4199289611e5f3aeb77dcc9043cf85fe6699c134d8d23911711
